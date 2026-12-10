@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zeenaf Tech Solutions · Forward deployed engineering for AI, cloud and DevSecOps</title>
+<meta name="description" content="Zeenaf Tech Solutions embeds senior engineers in your team to take AI, Kubernetes, cloud and DevSecOps work into production, then hands it over. Based in Bahrain, working across the GCC, India and remote.">
+<link rel="canonical" href="https://tech.zeenaf.com/">
+<meta name="theme-color" content="#0b2b27">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://tech.zeenaf.com/">
+<meta property="og:title" content="Zeenaf Tech Solutions · Forward deployed engineering">
+<meta property="og:description" content="Engineers who join your team and ship AI, cloud and DevSecOps to production.">
+<meta property="og:image" content="https://tech.zeenaf.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"Zeenaf Tech Solutions","url":"https://tech.zeenaf.com/","logo":"https://tech.zeenaf.com/icon-512.png","image":"https://tech.zeenaf.com/og-image.png","email":"zeenaf.tech@gmail.com","telephone":"+91-94878-71005","areaServed":["Bahrain","Gulf Cooperation Council","India"],"founder":{"@type":"Person","name":"Ameer Suhail","url":"https://ameer.zeenaf.com/"},"parentOrganization":{"@type":"Organization","name":"Zeenaf","url":"https://zeenaf.com/"},"knowsAbout":["Forward deployed engineering","AI in production","Kubernetes","Rancher","AWS","Azure","DevSecOps","Platform engineering"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: senior, direct, no hype. Engineers talking to engineering leaders.
+IDEA: engineers who sit inside the client's team and ship to production.
+COLOUR and TYPE: deep teal #0b2b27 / #0f3b36, mint #3ddc97, coral #ff6b4a accent; Plus Jakarta Sans, JetBrains Mono for the pipeline card.
+*/
+:root{--deep:#0b2b27;--ink:#0f3b36;--ink2:#14524b;--mint:#3ddc97;--coral:#ff6b4a;--bg:#ffffff;--soft:#eef8f4;--mute:#4b6461;--line:#d7e9e3;--dmute:#b8d6cf;--dline:#ffffff1f}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Plus Jakarta Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px)}
+.band{padding:clamp(56px,8vw,104px) 0}
+header{position:sticky;top:0;z-index:20;background:#0b2b27eb;backdrop-filter:blur(10px);border-bottom:1px solid var(--dline);color:#fff}
+header .wrap{display:flex;align-items:center;gap:14px;min-height:66px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:21px;letter-spacing:-.02em;margin-right:auto}
+.logo svg{width:36px;height:36px;flex:none}
+.logo span{color:var(--dmute);font-weight:600}
+nav.links{display:flex;gap:2px}
+nav.links a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:10px;color:var(--dmute)}
+nav.links a:hover{background:#ffffff12;color:#fff}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-size:16px;font-family:inherit;white-space:nowrap}
+.btn.mint{background:var(--mint);color:var(--deep)}.btn.mint:hover{background:#5ee6ab}
+.btn.ghost{border:2px solid #ffffff33;color:#fff}.btn.ghost:hover{background:#ffffff12}
+.btn.main{background:var(--ink);color:#fff}.btn.main:hover{background:var(--ink2)}
+.btn.line{border:2px solid var(--line);background:#fff;color:var(--ink)}
+a:focus-visible,.btn:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+/* hero */
+.hero{background:var(--deep);color:#fff;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--dline) 1px,transparent 1px),linear-gradient(90deg,var(--dline) 1px,transparent 1px);background-size:56px 56px;mask-image:radial-gradient(70% 70% at 70% 40%,#000,transparent 80%);opacity:.4}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:10px;border:1px solid #3ddc9755;background:#3ddc9712;color:var(--mint);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:7px 14px;border-radius:999px}
+.tag i{width:8px;height:8px;border-radius:50%;background:var(--mint)}
+.hero h1{font-size:clamp(40px,5.6vw,66px);font-weight:800;letter-spacing:-.03em;margin:20px 0 0}
+.hero h1 span{color:var(--mint)}
+.hero p{font-size:19px;color:var(--dmute);max-width:56ch;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.where{margin-top:28px;font-size:14px;color:#7fb3a8}
+.pipe{background:#071f1c;border:1px solid var(--dline);border-radius:20px;box-shadow:0 40px 80px -40px #000;font-family:"JetBrains Mono",ui-monospace,monospace;font-size:14px;overflow:hidden}
+.pipe .bar{display:flex;gap:7px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--dline);color:#7fb3a8;font-size:12px}
+.pipe .bar i{width:10px;height:10px;border-radius:50%;background:#ffffff22}.pipe .bar i:first-child{background:var(--coral)}.pipe .bar i:nth-child(2){background:var(--mint)}
+.pipe .bar span{margin-left:8px}
+.pipe ol{list-style:none;margin:0;padding:18px 20px;display:grid;gap:12px}
+.pipe li{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;color:#d7ede7;opacity:0;animation:in .5s forwards}
+.pipe li:nth-child(1){animation-delay:.2s}.pipe li:nth-child(2){animation-delay:.6s}.pipe li:nth-child(3){animation-delay:1s}.pipe li:nth-child(4){animation-delay:1.4s}.pipe li:nth-child(5){animation-delay:1.8s}.pipe li:nth-child(6){animation-delay:2.2s}
+.pipe li svg{width:20px;height:20px;color:var(--mint)}
+.pipe li em{font-style:normal;color:#7fb3a8;font-size:12px}
+.pipe li.live{color:#fff}.pipe li.live em{color:var(--mint)}
+.pipe .foot{border-top:1px solid var(--dline);padding:14px 20px;color:#7fb3a8;font-size:12px;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.pipe .foot b{color:var(--mint);font-weight:500}
+@keyframes in{from{opacity:0;transform:translateX(-8px)}to{opacity:1;transform:none}}
+/* sections */
+h2{font-size:clamp(30px,3.8vw,46px);font-weight:800;letter-spacing:-.02em}
+.kick{font-weight:700;color:var(--ink2);font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px}
+.lead{color:var(--mute);max-width:64ch;margin:16px 0 40px;font-size:18px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.pt{border-top:3px solid var(--mint);padding-top:18px}
+.pt h3{font-size:21px;margin-bottom:8px}.pt p{margin:0;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{border:1px solid var(--line);border-radius:20px;padding:28px;background:#fff;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px -22px #0f3b3655}
+.ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:var(--soft);color:var(--ink2);margin-bottom:16px}
+.ic svg{width:26px;height:26px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{margin:0;color:var(--mute);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none}
+.chips li{font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;background:var(--soft);color:var(--ink2)}
+/* engagements */
+.soft{background:var(--soft)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.plan{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:6px;position:relative}
+.plan.hot{border:2px solid var(--ink)}
+.plan .badge{position:absolute;top:-13px;left:24px;background:var(--coral);color:#fff;font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.plan h3{font-size:21px}
+.plan .len{font-weight:700;color:var(--ink2);font-size:15px}
+.plan p{margin:6px 0 0;color:var(--mute);font-size:16px}
+.plan ul{margin:14px 0 20px;padding:0;list-style:none;display:grid;gap:8px;font-size:15px;flex:1}
+.plan li{padding-left:24px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:4px;width:16px;height:16px;border-radius:50%;background:var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='m6 12 4 4 8-8' fill='none' stroke='%230f3b36' stroke-width='3'/%3E%3C/svg%3E") center/11px no-repeat}
+.fine{font-size:14px;color:var(--mute);margin:20px 0 0}
+/* steps */
+.steps{background:var(--deep);color:#fff}
+.steps .lead{color:var(--dmute)}.steps .kick{color:var(--mint)}
+.st{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;list-style:none;margin:0;padding:0;counter-reset:s}
+.st li{border-top:3px solid var(--mint);padding-top:18px}
+.st li::before{counter-increment:s;content:"0" counter(s);display:block;font-weight:800;font-size:44px;color:var(--mint);line-height:1}
+.st h3{font-size:22px;margin:10px 0 4px}.st .len{font-size:14px;color:#7fb3a8;font-weight:600}
+.st p{margin:8px 0 0;color:#c9e2dc;font-size:16px}
+/* industries */
+.inds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.ind{border:1px solid var(--line);border-radius:16px;padding:20px;background:#fff}
+.ind b{display:block;font-size:18px}.ind span{font-size:15px;color:var(--mute)}
+/* founder */
+.founder{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
+.who{background:var(--deep);color:#fff;border-radius:24px;padding:30px}
+.who .av{width:72px;height:72px;border-radius:20px;background:var(--ink2);display:grid;place-items:center;font-weight:800;font-size:26px;color:var(--mint);margin-bottom:18px}
+.who h3{font-size:26px}.who .role{color:var(--dmute);margin:4px 0 18px}
+.who ul{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:8px;font-size:15px;color:#d7ede7}
+.who li{padding-left:20px;position:relative}.who li::before{content:"";position:absolute;left:0;top:9px;width:8px;height:8px;border-radius:50%;background:var(--mint)}
+.who .row{display:flex;flex-wrap:wrap;gap:10px}
+.who .row a{font-size:14px;font-weight:700;text-decoration:none;border:1px solid #ffffff33;border-radius:999px;padding:8px 14px}.who .row a:hover{background:#ffffff12}
+.certs{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:18px 0 0;padding:0}
+.certs li{font-size:14px;font-weight:700;padding:8px 12px;border-radius:12px;border:1px solid var(--line);background:#fff}
+.quote{font-size:clamp(22px,2.4vw,28px);font-weight:700;letter-spacing:-.01em;line-height:1.35;margin:0}
+.quote span{color:var(--ink2);background:linear-gradient(transparent 62%,#3ddc9766 62%)}
+/* contact */
+.box{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:30px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:26px;padding:clamp(26px,4vw,48px)}
+.clist{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.clist li{display:flex;gap:14px;align-items:center}
+.clist .ic{margin:0;width:46px;height:46px}
+.clist small{display:block;color:var(--mute);font-size:13px}
+.clist a{font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.stack{display:grid;gap:12px}
+footer{padding:28px 0;font-size:14px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
+.reveal.show{opacity:1;transform:none}
+@media(max-width:960px){nav.links{display:none}.inds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:860px){.hero .wrap,.box,.founder,.grid,.three,.plans,.st{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){header .btn span{display:none}header .btn{padding:0 14px}.hero p{font-size:17px}.inds{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.pipe li{opacity:1}.reveal{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="mark" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#14524b"/><path fill="none" stroke="#3ddc97" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round" transform="translate(-1.75 0)" d="M8 14.5H21L8.5 33.5C14 33.5 19.5 33.8 22.6 31.2C24.4 29.6 24.6 26.4 24.6 22.5V21.5C24.6 17 27.6 14 31.4 14C35.4 14 38.2 16.8 38.2 21.2V29.5C38.2 33 40.2 35 43.5 34"/><circle cx="42.8" cy="27" r="2.2" fill="#ff6b4a"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></g></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M10 10h4v4h-4z"/></g></symbol>
+  <symbol id="i-k8s" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2.5 20.5 7v10L12 21.5 3.5 17V7Z"/><circle cx="12" cy="12" r="3"/><path d="M12 5.5V9M12 15v3.5M6.5 9l3 1.6M14.5 13.4l3 1.6M6.5 15l3-1.6M14.5 10.6l3-1.6" stroke-linecap="round"/></g></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6Z"/><path d="m9 12 2 2 4-4"/></g></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M7 18.5h10.5a4 4 0 0 0 .6-7.95A6 6 0 0 0 6.6 9.1 4.75 4.75 0 0 0 7 18.5Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 7 8.5-7"/></g></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 20l1.3-3.9A8 8 0 1 1 8 19Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.5 7-12a7 7 0 0 0-14 0c0 5.5 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></g></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Zeenaf Tech Solutions home"><svg><use href="#mark"/></svg>zeenaf <span>tech</span></a>
+    <nav class="links" aria-label="Sections">
+      <a href="#fde">What is FDE</a><a href="#services">Services</a><a href="#engage">Engagements</a><a href="#how">How we work</a><a href="#founder">Founder</a>
+    </nav>
+    <a class="btn mint" href="#contact"><svg width="20" height="20" aria-hidden="true"><use href="#i-mail"/></svg><span>Start a pilot</span></a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero band">
+  <div class="wrap">
+    <div>
+      <span class="tag"><i></i>Forward deployed engineering</span>
+      <h1>Engineers in your team.<br><span>AI and cloud in production.</span></h1>
+      <p>Zeenaf Tech Solutions places senior engineers inside your organisation. We take AI, Kubernetes, cloud and DevSecOps work from idea to running in production, in your environment, then hand it over to your team.</p>
+      <div class="cta">
+        <a class="btn mint" href="#contact">Start a pilot</a>
+        <a class="btn ghost" href="#how">How we work</a>
+      </div>
+      <p class="where">Based in Bahrain · working with teams across the GCC, India and remote</p>
+    </div>
+    <div class="pipe" aria-label="Example of a forward deployed engagement, step by step">
+      <div class="bar"><i></i><i></i><i></i><span>engagement.log</span></div>
+      <ol>
+        <li><svg><use href="#i-check"/></svg>discover · systems, data, risks<em>week 1</em></li>
+        <li><svg><use href="#i-check"/></svg>agree one measurable outcome<em>week 1</em></li>
+        <li><svg><use href="#i-check"/></svg>build in your repos and cloud<em>week 2</em></li>
+        <li><svg><use href="#i-check"/></svg>secure · scan · policy · secrets<em>week 3</em></li>
+        <li><svg><use href="#i-check"/></svg>deploy to production<em>week 4</em></li>
+        <li class="live"><svg><use href="#i-check"/></svg>hand over · runbooks · training<em>live</em></li>
+      </ol>
+      <div class="foot"><span>status: <b>running in production</b></span><span>owner: your team</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="fde" class="band">
+  <div class="wrap">
+    <p class="kick reveal">What is forward deployed engineering?</p>
+    <h2 class="reveal">Not slides. Software running in your environment.</h2>
+    <p class="lead reveal">A forward deployed engineer works inside your team, on your real systems, until the result is live and your people can run it. It closes the gap between a promising pilot and something the business actually uses.</p>
+    <div class="three">
+      <div class="pt reveal"><h3>We join your team</h3><p>Your stand-ups, your tools, your security rules. No black-box delivery from outside.</p></div>
+      <div class="pt reveal"><h3>We own the outcome</h3><p>One clear goal agreed up front, measured in production, not in a demo.</p></div>
+      <div class="pt reveal"><h3>We leave you stronger</h3><p>Runbooks, documentation and hands-on training, so your team owns it when we step back.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services" class="band soft">
+  <div class="wrap">
+    <p class="kick reveal">Services</p>
+    <h2 class="reveal">What we deploy</h2>
+    <p class="lead reveal">Four areas, often combined in one engagement: the AI use case, the platform it runs on, and the security around it.</p>
+    <div class="grid">
+      <div class="card reveal"><span class="ic"><svg><use href="#i-ai"/></svg></span><h3>AI in production</h3><p>Take an AI use case from prototype to a reliable service: assistants, document and knowledge search, agents and automations, running on your cloud with your data controls.</p>
+        <ul class="chips"><li>LLM apps</li><li>RAG</li><li>Agents</li><li>Evaluation</li><li>Guardrails</li><li>Observability</li></ul></div>
+      <div class="card reveal"><span class="ic"><svg><use href="#i-k8s"/></svg></span><h3>Kubernetes and platform engineering</h3><p>Design, build or rescue the platform your teams deploy to. Multi-cluster management, GitOps and upgrades that don't keep people up at night.</p>
+        <ul class="chips"><li>Rancher</li><li>RKE2</li><li>EKS</li><li>AKS</li><li>GKE</li><li>GitOps</li></ul></div>
+      <div class="card reveal"><span class="ic"><svg><use href="#i-shield"/></svg></span><h3>DevSecOps and compliance</h3><p>Security built into delivery, ready for audit in regulated industries like banking and insurance.</p>
+        <ul class="chips"><li>Secure CI/CD</li><li>Image scanning</li><li>Secrets</li><li>Policy as code</li><li>Audit trails</li></ul></div>
+      <div class="card reveal"><span class="ic"><svg><use href="#i-cloud"/></svg></span><h3>Cloud on AWS and Azure</h3><p>Landing zones, migrations and the day-two work: identity, networking, cost and reliability.</p>
+        <ul class="chips"><li>AWS</li><li>Azure</li><li>Infrastructure as code</li><li>Migration</li><li>Cost control</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="engage" class="band">
+  <div class="wrap">
+    <p class="kick reveal">Engagements</p>
+    <h2 class="reveal">Ready-made ways to start</h2>
+    <p class="lead reveal">Pick the shape that fits. Every engagement starts with a short call and a written scope.</p>
+    <div class="plans">
+      <div class="plan hot reveal">
+        <span class="badge">Most popular</span>
+        <h3>Pilot sprint</h3>
+        <span class="len">2–4 weeks</span>
+        <p>One use case, taken all the way to production-ready.</p>
+        <ul><li>Discovery and success measure</li><li>Build in your environment</li><li>Security review and hardening</li><li>Handover and go / no-go report</li></ul>
+        <a class="btn main" href="#contact">Scope a pilot</a>
+      </div>
+      <div class="plan reveal">
+        <h3>Embedded engineer</h3>
+        <span class="len">Monthly</span>
+        <p>A senior engineer working inside your team, part-time or full-time.</p>
+        <ul><li>Joins your rituals and tools</li><li>Ships AI, platform or security work</li><li>Mentors your engineers</li><li>Monthly outcome review</li></ul>
+        <a class="btn line" href="#contact">Discuss an engineer</a>
+      </div>
+      <div class="plan reveal">
+        <h3>Platform health check</h3>
+        <span class="len">1–2 weeks</span>
+        <p>A fixed-scope review of your Kubernetes, cloud or pipeline setup.</p>
+        <ul><li>Security and reliability findings</li><li>Prioritised fix list</li><li>Quick wins fixed on the spot</li><li>Roadmap for the next quarter</li></ul>
+        <a class="btn line" href="#contact">Book a health check</a>
+      </div>
+    </div>
+    <p class="fine reveal">Pricing depends on scope and location. We send a fixed quote after the first call.</p>
+  </div>
+</section>
+
+<section id="how" class="band steps">
+  <div class="wrap">
+    <p class="kick reveal">How we work</p>
+    <h2 class="reveal">Discover. Deploy. Hand over.</h2>
+    <p class="lead reveal">Short loops, visible progress, and a clear finish line.</p>
+    <ol class="st">
+      <li class="reveal"><h3>Discover</h3><span class="len">About a week</span><p>We map your systems, data and constraints with your team, and agree one outcome we can measure in production.</p></li>
+      <li class="reveal"><h3>Deploy</h3><span class="len">Weekly demos</span><p>We build inside your repositories, cloud and security rules, and show working software every week.</p></li>
+      <li class="reveal"><h3>Hand over</h3><span class="len">Before we leave</span><p>Runbooks, documentation and pairing sessions, so your team runs it confidently without us.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <p class="kick reveal">Experience</p>
+    <h2 class="reveal">Industries we know</h2>
+    <p class="lead reveal">Hands-on delivery experience across regulated and fast-moving sectors.</p>
+    <div class="inds">
+      <div class="ind reveal"><b>Banking</b><span>Secure platforms, audit-ready delivery</span></div>
+      <div class="ind reveal"><b>Insurance</b><span>Modernising core and customer systems</span></div>
+      <div class="ind reveal"><b>Real estate</b><span>Cloud and application platforms</span></div>
+      <div class="ind reveal"><b>Recruitment</b><span>Operations and service platforms</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="founder" class="band soft">
+  <div class="wrap founder">
+    <div class="who reveal">
+      <div class="av" aria-hidden="true">AS</div>
+      <h3>Ameer Suhail</h3>
+      <p class="role">Founder and lead engineer</p>
+      <ul>
+        <li>9+ years in IT operations, DevOps and DevSecOps</li>
+        <li>6 years of Kubernetes, 4 of Rancher across RKE/RKE2, EKS, AKS and GKE</li>
+        <li>Senior technical lead in DevSecOps engineering</li>
+        <li>Delivery for banking, insurance and real estate</li>
+      </ul>
+      <div class="row">
+        <a href="https://ameer.zeenaf.com/">Portfolio</a>
+        <a href="https://in.linkedin.com/in/ameersuhail-j" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div>
+      <p class="kick reveal">Founder</p>
+      <p class="quote reveal">"I started in a service desk and grew into DevSecOps. Zeenaf Tech is how I bring that <span>hands-on, production-first</span> way of working to more teams."</p>
+      <ul class="certs reveal" aria-label="Certifications">
+        <li>AWS Solutions Architect – Associate</li><li>Azure AZ-305</li><li>Azure AZ-104</li><li>Azure AZ-900</li><li>Microsoft SC-900</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="band">
+  <div class="wrap">
+    <div class="box reveal">
+      <div>
+        <p class="kick">Contact</p>
+        <h2>Have a use case that's stuck in pilot?</h2>
+        <p class="lead" style="margin-bottom:24px">Tell us what you're trying to ship. We'll reply with questions, a suggested engagement and a fixed quote.</p>
+        <div class="cta">
+          <a class="btn main" href="mailto:zeenaf.tech@gmail.com?subject=Zeenaf%20Tech%20-%20pilot%20enquiry">Email us</a>
+          <a class="btn line" href="https://wa.me/919487871005?text=Hi%20Zeenaf%20Tech%2C%20I%27d%20like%20to%20discuss%20an%20engagement." target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </div>
+      <ul class="clist">
+        <li><span class="ic"><svg><use href="#i-mail"/></svg></span><div><small>Email</small><a href="mailto:zeenaf.tech@gmail.com">zeenaf.tech@gmail.com</a></div></li>
+        <li><span class="ic"><svg><use href="#i-chat"/></svg></span><div><small>WhatsApp</small><a href="https://wa.me/919487871005" target="_blank" rel="noopener">+91 94878 71005</a></div></li>
+        <li><span class="ic"><svg><use href="#i-pin"/></svg></span><div><small>Where</small><b>Bahrain · GCC · India · remote</b></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Zeenaf Tech Solutions · part of <a href="https://zeenaf.com/">Zeenaf</a></span>
+    <span>Also from Zeenaf: <a href="https://web.zeenaf.com/">websites for small businesses</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('show')});return;}
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target);}})},{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
